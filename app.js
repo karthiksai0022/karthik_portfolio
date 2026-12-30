@@ -608,9 +608,7 @@ function switchLabTab(tabId) {
 function openResumeModal(type) {
   const resumeTitles = {
     data_analyst: "Data Analyst Resume - Cheemakurthi Naga Venkata Sai karthik",
-    ai_developer: "AI Developer Resume - Cheemakurthi Naga Venkata Sai karthik",
-    adas_engineer: "ADAS Data & Analytics Engineer Resume - Cheemakurthi Naga Venkata Sai karthik",
-    software_engineer: "Software Engineer Resume - Cheemakurthi Naga Venkata Sai karthik"
+    associate_analyst: "Associate Analyst Resume - Cheemakurthi Naga Venkata Sai karthik"
   };
 
   const title = resumeTitles[type] || "Interactive Resume Viewer";

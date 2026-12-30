@@ -693,8 +693,10 @@ section {
 /* ================= RESUME HUB ================= */
 .resumes-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.8rem;
+  max-width: 920px;
+  margin: 0 auto;
 }
 
 .resume-card {
